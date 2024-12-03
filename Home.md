@@ -3,9 +3,9 @@
 This dependency is lets you add new tiles (and drops), new caves (and change the cave generation), new achievements and new gamemodes.
 
 Mods using this dependency : 
-- All You Can Mine (POModder)
-- Fake Resources (POModder)
-- Endless Combat Mode (POModder)
+- [All You Can Mine](https://github.com/lafitteque/POModder-AllYouCanMine) (POModder)
+- [Fake Resources](https://github.com/lafitteque/POModder-FakeResources) (POModder)
+- [Endless Combat Mode](https://github.com/lafitteque/POModder-EndlessCombatMode) (POModder)
 
 This dependency takes over Tile.gd, MultiplayerLoadoutStage.gd, Map.gd and LevelStage.gd. Hooks have been added to all of these except LevelStage.gd.
 This means that, if you want to change something from LevelStage.gd, this dependency will not be compatible with your mod. In this case please contact me so we can find a solution. If you use this dependency, your mod will be compatible with the mods listed above.
